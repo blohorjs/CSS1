@@ -1,0 +1,119 @@
+/* Mengatur font dasar dan latar belakang halaman */
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background-color: #f4f7f9;
+    color: #333;
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* Kontainer utama untuk formulir */
+.form-container {
+    background-color: #ffffff;
+    padding: 30px 40px;
+    border-radius: 12px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+    width: 100%;
+    max-width: 700px;
+}
+
+/* Judul utama */
+h2 {
+    text-align: center;
+    color: #2c3e50;
+    margin-bottom: 30px;
+    font-weight: 600;
+}
+
+/* Mengatur grup fieldset */
+fieldset {
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 25px;
+}
+
+/* Judul untuk setiap fieldset */
+legend {
+    font-weight: 600;
+    color: #3498db;
+    padding: 0 10px;
+    font-size: 1.1em;
+}
+
+/* Kontainer untuk setiap input dan label */
+.input-group {
+    margin-bottom: 20px;
+}
+
+/* Label untuk input fields */
+label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 500;
+    font-size: 0.9em;
+}
+
+/* Styling untuk semua input text, email, tel, date, dan select */
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="date"],
+select {
+    width: 100%;
+    padding: 12px 15px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    box-sizing: border-box; /* Agar padding tidak menambah lebar */
+    font-size: 1em;
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+/* Efek saat input di-klik (focus) */
+input:focus,
+select:focus {
+    outline: none;
+    border-color: #3498db;
+    box-shadow: 0 0 5px rgba(52, 152, 219, 0.5);
+}
+
+/* Grup untuk radio button */
+.radio-group {
+    display: flex;
+    align-items: center;
+    gap: 20px; /* Jarak antar radio button */
+}
+
+.radio-item {
+    display: flex;
+    align-items: center;
+}
+
+input[type="radio"] {
+    margin-right: 8px;
+    accent-color: #3498db; /* Warna radio button saat dipilih */
+}
+
+/* Tombol Submit */
+input[type="submit"] {
+    width: 100%;
+    background-color: #3498db;
+    color: white;
+    padding: 15px;
+    border: none;
+    border-radius: 6px;
+    font-size: 1.1em;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+/* Efek saat kursor di atas tombol submit */
+input[type="submit"]:hover {
+    background-color: #2980b9;
+    transform: translateY(-2px);
+}

@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+    "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en">
+<head>
+    <title>Hotel Room Reservation</title>
+    <link rel="stylesheet" type="text/css" href="styles.css" />
+</head>
+<body>
+
+<div class="form-container">
+    <h2>Hotel Room Reservation</h2>
+
+    <form action="#" method="post">
+        <fieldset>
+            <legend>Personal Data</legend>
+            <div class="input-group">
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name" required="required" />
+            </div>
+            <div class="input-group">
+                <label>Gender</label>
+                <div class="radio-group">
+                    <div class="radio-item">
+                        <input type="radio" id="male" name="gender" value="male" />
+                        <label for="male">Male</label>
+                    </div>
+                    <div class="radio-item">
+                        <input type="radio" id="female" name="gender" value="female" />
+                        <label for="female">Female</label>
+                    </div>
+                </div>
+            </div>
+            <div class="input-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" required="required" />
+            </div>
+            <div class="input-group">
+                <label for="telp">Phone Number</label>
+                <input type="tel" id="telp" name="telp" required="required" />
+            </div>
+        </fieldset>
+
+        <fieldset>
+            <legend>Reservation Details</legend>
+            <div class="input-group">
+                <label for="reservation_name">Reservation Name</label>
+                <input type="text" id="reservation_name" name="reservation_name" required="required" />
+            </div>
+            <div class="input-group">
+                <label for="booking_date">Booking Date</label>
+                <input type="date" id="booking_date" name="booking_date" required="required" />
+            </div>
+            <div class="input-group">
+                <label for="room_type">Room Type</label>
+                <select id="room_type" name="room_type">
+                    <option value="deluxe">Deluxe</option>
+                    <option value="standard">Standard</option>
+                    <option value="suite">Suite</option>
+                </select>
+            </div>
+            <div class="input-group">
+                <label for="bed_type">Bed Type</label>
+                <select id="bed_type" name="bed_type">
+                    <option value="single">Single bed</option>
+                    <option value="double">Double bed</option>
+                </select>
+            </div>
+            <div class="input-group">
+                <label>Breakfast</label>
+                <div class="radio-group">
+                     <div class="radio-item">
+                        <input type="radio" id="with" name="breakfast" value="with" />
+                        <label for="with">With Breakfast</label>
+                    </div>
+                    <div class="radio-item">
+                        <input type="radio" id="without" name="breakfast" value="without" />
+                        <label for="without">Without Breakfast</label>
+                    </div>
+                </div>
+            </div>
+        </fieldset>
+
+        <fieldset>
+            <legend>Payment</legend>
+            <div class="input-group">
+                <label for="checkin">Check-in Date</label>
+                <input type="date" id="checkin" name="checkin" required="required" />
+            </div>
+            <div class="input-group">
+                <label for="checkout">Check-out Date</label>
+                <input type="date" id="checkout" name="checkout" required="required" />
+            </div>
+            <div class="input-group">
+                <label for="payment">Payment Method</label>
+                <select id="payment" name="payment">
+                    <option value="cash">Cash</option>
+                    <option value="credit">Credit Card</option>
+                    <option value="transfer">Bank Transfer</option>
+                </select>
+            </div>
+        </fieldset>
+
+        <input type="submit" value="Submit Reservation" />
+    </form>
+</div>
+
+</body>
+</html>
